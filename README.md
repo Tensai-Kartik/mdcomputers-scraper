@@ -147,8 +147,3 @@ This scraper is engineered for non-blocking execution and never crashes under un
 - [ ] Export to alternative formats such as JSON / SQLite.
 - [ ] Add async batch fetching using `aiohttp` or `httpx` for multi-keyword processing.
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
